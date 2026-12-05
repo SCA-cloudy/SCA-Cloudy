@@ -1,6 +1,6 @@
 # SCA-cloudy
 
-**포트폴리오 매거진** · [2026Portfolio](https://github.com/SCA-cloudy/2026Portfolio)
+**포트폴리오 매거진** · [cloudy-portfolio2026.vercel.app](https://cloudy-portfolio2026.vercel.app/)
 
 ---
 
